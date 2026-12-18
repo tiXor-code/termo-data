@@ -1,13 +1,13 @@
 {
   "fetch_date_utc": "2026-12-18",
   "functionare.html": {
-    "bytes": 170708,
-    "last_change_utc": "2026-12-18T03:55:28+00:00",
-    "sha256": "9ba3a4ec18ac9bdd86b7dcb4e70a1eab2625ba6d0d94b9a8e50131a653842f58"
+    "bytes": 173686,
+    "last_change_utc": "2026-12-18T10:10:05+00:00",
+    "sha256": "e48f9cc548fde256102ee62b95297b9c8488e6610c426b50851eed5971adcc22"
   },
   "harta.html": {
-    "bytes": 174182,
-    "last_change_utc": "2026-12-18T03:55:28+00:00",
-    "sha256": "2aeb7736b1366855cd85fe246bca1a60344cb18b82357e4c8e0cb83d32b40b4a"
+    "bytes": 174412,
+    "last_change_utc": "2026-12-18T10:10:05+00:00",
+    "sha256": "b05fe19f8717f788babc4e34a03ed68acb3033b96f6761b22e6d3cc10c1ea642"
   }
 }
