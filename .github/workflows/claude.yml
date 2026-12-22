@@ -35,7 +35,7 @@ jobs:
       - uses: actions/checkout@v4
         with:
           fetch-depth: 0
-      - name: Guard: token present
+      - name: "Guard: token present"
         id: guard
         run: |
           if [ -z "${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}" ]; then
@@ -54,5 +54,7 @@ jobs:
           # No prompt -> interactive mode: implement the requested change on the branch,
           # add/adjust tests to match the repo's conventions, and push. Read CLAUDE.md /
           # AGENTS.md for the repo's build + test commands before pushing.
+          # "opus" is an alias for the current Opus model, so no version is pinned here.
           claude_args: |
+            --model opus
             --max-turns 40

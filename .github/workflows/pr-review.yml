@@ -81,6 +81,8 @@ jobs:
                  `gh pr review ${{ github.event.pull_request.number }} --request-changes --body "<specific, actionable items>"`
                  then `gh pr comment ${{ github.event.pull_request.number }} --body "@claude please address this review: <concise bullet list>"`.
             Never post secrets or tokens in a comment. Reference file:line only.
+          # "opus" is an alias for the current Opus model, so no version is pinned here.
           claude_args: |
+            --model opus
             --allowedTools "Bash(gh pr view:*),Bash(gh pr diff:*),Bash(gh pr review:*),Bash(gh pr comment:*),Bash(gh pr edit:*),Bash(gh pr checks:*),Bash(gh label:*),Bash(git log:*),Bash(git diff:*),Bash(cat:*),Bash(ls:*),Bash(grep:*),Bash(rg:*)"
             --max-turns 30
